@@ -456,16 +456,6 @@ const chains = [
     ]
   },
   {
-    "id": 1672,
-    "key": "pharos",
-    "name": "Pharos Mainnet",
-    "rpcs": [
-      "https://infra.originstake.com/pharos/evm",
-      "https://pharos.drpc.org",
-      "https://rpc.pharos.xyz"
-    ]
-  },
-  {
     "id": 5000,
     "key": "mantle",
     "name": "Mantle",
@@ -487,6 +477,16 @@ const chains = [
       "https://rpc.driftguard.live/mantle",
       "https://rpc.swiftnodes.io/rpc/mantle?key=${SWIFTNODES_API_KEY}",
       "https://5000.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 1672,
+    "key": "pharos",
+    "name": "Pharos Mainnet",
+    "rpcs": [
+      "https://infra.originstake.com/pharos/evm",
+      "https://pharos.drpc.org",
+      "https://rpc.pharos.xyz"
     ]
   },
   {
@@ -670,6 +670,18 @@ const chains = [
     ]
   },
   {
+    "id": 98866,
+    "key": "plume-mainnet",
+    "name": "Plume Mainnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/98866",
+      "https://plume.drpc.org",
+      "https://plume-mainnet.gateway.tatum.io",
+      "https://rpc.plume.org",
+      "https://98866.rpc.thirdweb.com"
+    ]
+  },
+  {
     "id": 59144,
     "key": "linea",
     "name": "Linea",
@@ -691,34 +703,6 @@ const chains = [
     ]
   },
   {
-    "id": 98866,
-    "key": "plume-mainnet",
-    "name": "Plume Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/98866",
-      "https://plume.drpc.org",
-      "https://plume-mainnet.gateway.tatum.io",
-      "https://rpc.plume.org",
-      "https://98866.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 1329,
-    "key": "sei",
-    "name": "Sei Network",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/1329",
-      "https://evm-rpc.sei-apis.com",
-      "https://sei.drpc.org",
-      "https://sei-evm-rpc.stakeme.pro",
-      "https://sei-public.nodies.app",
-      "https://sei.api.pocket.network",
-      "https://rpc.swiftnodes.io/rpc/sei",
-      "https://rpc.swiftnodes.io/rpc/sei?key=${SWIFTNODES_API_KEY}",
-      "https://1329.rpc.thirdweb.com"
-    ]
-  },
-  {
     "id": 252,
     "key": "frax",
     "name": "Fraxtal",
@@ -736,22 +720,19 @@ const chains = [
     ]
   },
   {
-    "id": 222222,
-    "key": "hdx",
-    "name": "Hydration",
+    "id": 1329,
+    "key": "sei",
+    "name": "Sei Network",
     "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/222222",
-      "https://rpc.hydradx.cloud",
-      "https://hydration-rpc.n.dwellir.com",
-      "https://rpc.helikon.io/hydradx",
-      "https://hydration.dotters.network",
-      "https://rpc.cay.hydration.cloud",
-      "https://rpc.parm.hydration.cloud",
-      "https://rpc.roach.hydration.cloud",
-      "https://rpc.zipp.hydration.cloud",
-      "https://rpc.sin.hydration.cloud",
-      "https://rpc.coke.hydration.cloud",
-      "https://222222.rpc.thirdweb.com"
+      "https://lb.routeme.sh/rpc/evm/1329",
+      "https://evm-rpc.sei-apis.com",
+      "https://sei.drpc.org",
+      "https://sei-evm-rpc.stakeme.pro",
+      "https://sei-public.nodies.app",
+      "https://sei.api.pocket.network",
+      "https://rpc.swiftnodes.io/rpc/sei",
+      "https://rpc.swiftnodes.io/rpc/sei?key=${SWIFTNODES_API_KEY}",
+      "https://1329.rpc.thirdweb.com"
     ]
   },
   {
@@ -772,6 +753,17 @@ const chains = [
       "https://unichain-rpc.blockreq.com/v1/rpc/public",
       "https://rpc.swiftnodes.io/rpc/unichain?key=${SWIFTNODES_API_KEY}",
       "https://130.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 42793,
+    "key": "etlk",
+    "name": "Etherlink Mainnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/42793",
+      "https://node.mainnet.etherlink.com",
+      "https://rpc.ankr.com/etherlink_mainnet",
+      "https://42793.rpc.thirdweb.com"
     ]
   },
   {
@@ -799,17 +791,6 @@ const chains = [
     ]
   },
   {
-    "id": 42793,
-    "key": "etlk",
-    "name": "Etherlink Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/42793",
-      "https://node.mainnet.etherlink.com",
-      "https://rpc.ankr.com/etherlink_mainnet",
-      "https://42793.rpc.thirdweb.com"
-    ]
-  },
-  {
     "id": 8217,
     "key": "kaia-mainnet",
     "name": "Kaia Mainnet",
@@ -826,6 +807,25 @@ const chains = [
       "https://kaia-mainnet.gateway.tatum.io",
       "https://rpc.swiftnodes.io/rpc/kaia?key=${SWIFTNODES_API_KEY}",
       "https://8217.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 222222,
+    "key": "hdx",
+    "name": "Hydration",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/222222",
+      "https://rpc.hydradx.cloud",
+      "https://hydration-rpc.n.dwellir.com",
+      "https://rpc.helikon.io/hydradx",
+      "https://hydration.dotters.network",
+      "https://rpc.cay.hydration.cloud",
+      "https://rpc.parm.hydration.cloud",
+      "https://rpc.roach.hydration.cloud",
+      "https://rpc.zipp.hydration.cloud",
+      "https://rpc.sin.hydration.cloud",
+      "https://rpc.coke.hydration.cloud",
+      "https://222222.rpc.thirdweb.com"
     ]
   },
   {
@@ -927,6 +927,16 @@ const chains = [
     ]
   },
   {
+    "id": 1729,
+    "key": "reya",
+    "name": "Reya Network",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/1729",
+      "https://rpc.reya.network",
+      "https://1729.rpc.thirdweb.com"
+    ]
+  },
+  {
     "id": 1868,
     "key": "soneium",
     "name": "Soneium",
@@ -939,16 +949,6 @@ const chains = [
       "https://rpc.swiftnodes.io/rpc/soneium",
       "https://rpc.swiftnodes.io/rpc/soneium?key=${SWIFTNODES_API_KEY}",
       "https://1868.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 1729,
-    "key": "reya",
-    "name": "Reya Network",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/1729",
-      "https://rpc.reya.network",
-      "https://1729.rpc.thirdweb.com"
     ]
   },
   {
@@ -975,14 +975,6 @@ const chains = [
     ]
   },
   {
-    "id": 996,
-    "key": "bnc",
-    "name": "Bifrost Polkadot Mainnet",
-    "rpcs": [
-      "https://hk.p.bifrost-rpc.liebi.com"
-    ]
-  },
-  {
     "id": 4326,
     "key": "megaeth",
     "name": "MegaETH",
@@ -992,6 +984,14 @@ const chains = [
       "https://megaeth.drpc.org",
       "https://megaeth.rpc.sentio.xyz",
       "https://mainnet.megaeth.com/rpc"
+    ]
+  },
+  {
+    "id": 996,
+    "key": "bnc",
+    "name": "Bifrost Polkadot Mainnet",
+    "rpcs": [
+      "https://hk.p.bifrost-rpc.liebi.com"
     ]
   },
   {
@@ -1041,18 +1041,6 @@ const chains = [
     ]
   },
   {
-    "id": 48900,
-    "key": "zircuit-mainnet",
-    "name": "Zircuit Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/48900",
-      "https://rpc.nodeflare.app/zircuit/public",
-      "https://mainnet.zircuit.com",
-      "https://zircuit.rpc.sentio.xyz",
-      "https://48900.rpc.thirdweb.com"
-    ]
-  },
-  {
     "id": 1313161554,
     "key": "aurora",
     "name": "Aurora Mainnet",
@@ -1066,6 +1054,18 @@ const chains = [
       "https://rpc.owlracle.info/aurora/70d38ce1826c4a60bb2a8e05a6c8b20f",
       "https://rpc.swiftnodes.io/rpc/aurora?key=${SWIFTNODES_API_KEY}",
       "https://1313161554.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 48900,
+    "key": "zircuit-mainnet",
+    "name": "Zircuit Mainnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/48900",
+      "https://rpc.nodeflare.app/zircuit/public",
+      "https://mainnet.zircuit.com",
+      "https://zircuit.rpc.sentio.xyz",
+      "https://48900.rpc.thirdweb.com"
     ]
   },
   {
@@ -1106,6 +1106,16 @@ const chains = [
     ]
   },
   {
+    "id": 20250217,
+    "key": "xp",
+    "name": "Xphere Mainnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/20250217",
+      "https://rpc.ankr.com/xphere_mainnet",
+      "https://en-bkk.x-phere.com"
+    ]
+  },
+  {
     "id": 60808,
     "key": "bob",
     "name": "BOB",
@@ -1142,16 +1152,6 @@ const chains = [
       "https://rpc.swiftnodes.io/rpc/story",
       "https://rpc.swiftnodes.io/rpc/story?key=${SWIFTNODES_API_KEY}",
       "https://1514.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 20250217,
-    "key": "xp",
-    "name": "Xphere Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/20250217",
-      "https://rpc.ankr.com/xphere_mainnet",
-      "https://en-bkk.x-phere.com"
     ]
   },
   {
@@ -1305,16 +1305,6 @@ const chains = [
     ]
   },
   {
-    "id": 105105,
-    "key": "xertra",
-    "name": "Xertra Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/105105",
-      "https://rpc.xertra.com",
-      "https://105105.rpc.thirdweb.com"
-    ]
-  },
-  {
     "id": 288,
     "key": "Boba",
     "name": "Boba Network",
@@ -1329,6 +1319,16 @@ const chains = [
       "https://api-boba-mainnet.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
       "https://rpc.swiftnodes.io/rpc/boba?key=${SWIFTNODES_API_KEY}",
       "https://288.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 105105,
+    "key": "xertra",
+    "name": "Xertra Mainnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/105105",
+      "https://rpc.xertra.com",
+      "https://105105.rpc.thirdweb.com"
     ]
   },
   {
@@ -1402,17 +1402,6 @@ const chains = [
     ]
   },
   {
-    "id": 5031,
-    "key": "Somnia",
-    "name": "Somnia Mainnet",
-    "rpcs": [
-      "https://somnia-rpc.publicnode.com",
-      "https://api.infra.mainnet.somnia.network",
-      "https://rpc.ankr.com/somnia_mainnet",
-      "https://5031.rpc.thirdweb.com"
-    ]
-  },
-  {
     "id": 173,
     "key": "eni",
     "name": "ENI Mainnet",
@@ -1447,6 +1436,17 @@ const chains = [
     ]
   },
   {
+    "id": 5031,
+    "key": "Somnia",
+    "name": "Somnia Mainnet",
+    "rpcs": [
+      "https://somnia-rpc.publicnode.com",
+      "https://api.infra.mainnet.somnia.network",
+      "https://rpc.ankr.com/somnia_mainnet",
+      "https://5031.rpc.thirdweb.com"
+    ]
+  },
+  {
     "id": 43111,
     "key": "hemi",
     "name": "Hemi",
@@ -1458,24 +1458,23 @@ const chains = [
     ]
   },
   {
-    "id": 42,
-    "key": "lukso",
-    "name": "LUKSO Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/42",
-      "https://rpc.mainnet.lukso.network",
-      "https://rpc.lukso.sigmacore.io",
-      "https://42.rpc.thirdweb.com",
-      "https://public-lukso.nownodes.io"
-    ]
-  },
-  {
     "id": 36900,
     "key": "adi",
     "name": "ADI Chain",
     "rpcs": [
       "https://adi.drpc.org",
       "https://rpc.adifoundation.ai"
+    ]
+  },
+  {
+    "id": 888,
+    "key": "wan",
+    "name": "Wanchain",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/888",
+      "https://gwan-ssl.wandevs.org:56891",
+      "https://gwan2-ssl.wandevs.org",
+      "https://888.rpc.thirdweb.com"
     ]
   },
   {
@@ -1494,14 +1493,15 @@ const chains = [
     ]
   },
   {
-    "id": 888,
-    "key": "wan",
-    "name": "Wanchain",
+    "id": 42,
+    "key": "lukso",
+    "name": "LUKSO Mainnet",
     "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/888",
-      "https://gwan-ssl.wandevs.org:56891",
-      "https://gwan2-ssl.wandevs.org",
-      "https://888.rpc.thirdweb.com"
+      "https://lb.routeme.sh/rpc/evm/42",
+      "https://rpc.mainnet.lukso.network",
+      "https://rpc.lukso.sigmacore.io",
+      "https://42.rpc.thirdweb.com",
+      "https://public-lukso.nownodes.io"
     ]
   },
   {
@@ -1579,14 +1579,6 @@ const chains = [
     ]
   },
   {
-    "id": 38833,
-    "key": "igra",
-    "name": "Igra Mainnet",
-    "rpcs": [
-      "https://rpc.igralabs.com:8545"
-    ]
-  },
-  {
     "id": 964,
     "key": "bittensor-evm-mainnet",
     "name": "Subtensor EVM",
@@ -1595,6 +1587,14 @@ const chains = [
       "https://bittensor-lite-public.nodies.app",
       "https://rpc.blockmachine.io",
       "https://lite.chain.opentensor.ai"
+    ]
+  },
+  {
+    "id": 38833,
+    "key": "igra",
+    "name": "Igra Mainnet",
+    "rpcs": [
+      "https://rpc.igralabs.com:8545"
     ]
   },
   {
@@ -1616,6 +1616,14 @@ const chains = [
     ]
   },
   {
+    "id": 6900,
+    "key": "cataclysm-1",
+    "name": "Nibiru cataclysm-1",
+    "rpcs": [
+      "https://evm-rpc.nibiru.fi"
+    ]
+  },
+  {
     "id": 7000,
     "key": "zetachain-mainnet",
     "name": "ZetaChain Mainnet",
@@ -1631,6 +1639,16 @@ const chains = [
     ]
   },
   {
+    "id": 361,
+    "key": "theta-mainnet",
+    "name": "Theta Mainnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/361",
+      "https://eth-rpc-api.thetatoken.org/rpc",
+      "https://361.rpc.thirdweb.com"
+    ]
+  },
+  {
     "id": 8822,
     "key": "iotaevm",
     "name": "IOTA EVM",
@@ -1641,16 +1659,6 @@ const chains = [
       "https://rpc.ankr.com/iota_evm",
       "https://iota-mainnet.gateway.tatum.io",
       "https://8822.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 361,
-    "key": "theta-mainnet",
-    "name": "Theta Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/361",
-      "https://eth-rpc-api.thetatoken.org/rpc",
-      "https://361.rpc.thirdweb.com"
     ]
   },
   {
@@ -1671,6 +1679,31 @@ const chains = [
     ]
   },
   {
+    "id": 42262,
+    "key": "emerald",
+    "name": "Oasis Emerald",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/42262",
+      "https://emerald.oasis.io",
+      "https://public.1rpc.io/oasis/emerald",
+      "https://oasis-mainnet.gateway.tatum.io",
+      "https://42262.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 239,
+    "key": "tacchain",
+    "name": "TAC Mainnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/239",
+      "https://rpc.ankr.com/tac",
+      "https://tac.drpc.org",
+      "https://rpc.tac.build",
+      "https://ws.rpc.tac.build",
+      "https://239.rpc.thirdweb.com"
+    ]
+  },
+  {
     "id": 20,
     "key": "esc",
     "name": "Elastos Smart Chain",
@@ -1686,15 +1719,14 @@ const chains = [
     ]
   },
   {
-    "id": 42262,
-    "key": "emerald",
-    "name": "Oasis Emerald",
+    "id": 248,
+    "key": "OAS",
+    "name": "Oasys Mainnet",
     "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/42262",
-      "https://emerald.oasis.io",
-      "https://public.1rpc.io/oasis/emerald",
-      "https://oasis-mainnet.gateway.tatum.io",
-      "https://42262.rpc.thirdweb.com"
+      "https://lb.routeme.sh/rpc/evm/248",
+      "https://rpc.mainnet.oasys.games",
+      "https://oasys.api.pocket.network",
+      "https://248.rpc.thirdweb.com"
     ]
   },
   {
@@ -1704,19 +1736,6 @@ const chains = [
     "rpcs": [
       "https://rpc.quai.network/cyprus1",
       "https://9.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 239,
-    "key": "tacchain",
-    "name": "TAC Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/239",
-      "https://rpc.ankr.com/tac",
-      "https://tac.drpc.org",
-      "https://rpc.tac.build",
-      "https://ws.rpc.tac.build",
-      "https://239.rpc.thirdweb.com"
     ]
   },
   {
@@ -1749,17 +1768,6 @@ const chains = [
     ]
   },
   {
-    "id": 248,
-    "key": "OAS",
-    "name": "Oasys Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/248",
-      "https://rpc.mainnet.oasys.games",
-      "https://oasys.api.pocket.network",
-      "https://248.rpc.thirdweb.com"
-    ]
-  },
-  {
     "id": 52014,
     "key": "etn-mainnet",
     "name": "Electroneum Mainnet",
@@ -1768,6 +1776,17 @@ const chains = [
       "https://rpc.ankr.com/electroneum",
       "https://rpc.electroneum.com",
       "https://52014.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 88,
+    "key": "vic",
+    "name": "Viction",
+    "rpcs": [
+      "https://viction.drpc.org",
+      "https://lb.routeme.sh/rpc/evm/88",
+      "https://rpc.viction.xyz",
+      "https://88.rpc.thirdweb.com"
     ]
   },
   {
@@ -1780,17 +1799,6 @@ const chains = [
       "https://rpc.bt.io",
       "https://bittorrent.drpc.org",
       "https://199.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 88,
-    "key": "vic",
-    "name": "Viction",
-    "rpcs": [
-      "https://viction.drpc.org",
-      "https://lb.routeme.sh/rpc/evm/88",
-      "https://rpc.viction.xyz",
-      "https://88.rpc.thirdweb.com"
     ]
   },
   {
@@ -1810,14 +1818,6 @@ const chains = [
       "https://taiko-rpc.publicnode.com",
       "https://rpc.swiftnodes.io/rpc/taiko?key=${SWIFTNODES_API_KEY}",
       "https://167000.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 6900,
-    "key": "cataclysm-1",
-    "name": "Nibiru cataclysm-1",
-    "rpcs": [
-      "https://evm-rpc.nibiru.fi"
     ]
   },
   {
@@ -1853,6 +1853,24 @@ const chains = [
     ]
   },
   {
+    "id": 61,
+    "key": "etc",
+    "name": "Ethereum Classic",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/61",
+      "https://etc.etcdesktop.com",
+      "https://rpc.etcmc.xyz",
+      "https://ethereum-classic-mainnet.gateway.tatum.io",
+      "https://rpc.swiftnodes.io/rpc/etc",
+      "https://rpc.classix.dev",
+      "https://etc.rivet.link",
+      "https://besu-at.etc-network.info",
+      "https://geth-at.etc-network.info",
+      "https://etc.mytokenpocket.vip",
+      "https://61.rpc.thirdweb.com"
+    ]
+  },
+  {
     "id": 32769,
     "key": "zil",
     "name": "Zilliqa 2",
@@ -1860,6 +1878,15 @@ const chains = [
       "https://lb.routeme.sh/rpc/evm/32769",
       "https://api.zilliqa.com",
       "https://32769.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 1990,
+    "key": "QIEV3",
+    "name": "QIEMainnet",
+    "rpcs": [
+      "https://rpc1mainnet.qie.digital",
+      "https://rpc5mainnet.qie.digital"
     ]
   },
   {
@@ -1884,29 +1911,20 @@ const chains = [
     ]
   },
   {
-    "id": 61,
-    "key": "etc",
-    "name": "Ethereum Classic",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/61",
-      "https://etc.etcdesktop.com",
-      "https://rpc.etcmc.xyz",
-      "https://ethereum-classic-mainnet.gateway.tatum.io",
-      "https://rpc.swiftnodes.io/rpc/etc",
-      "https://rpc.classix.dev",
-      "https://etc.rivet.link",
-      "https://besu-at.etc-network.info",
-      "https://geth-at.etc-network.info",
-      "https://etc.mytokenpocket.vip",
-      "https://61.rpc.thirdweb.com"
-    ]
-  },
-  {
     "id": 72957,
     "key": "RLS",
     "name": "Rayls Mainnet",
     "rpcs": [
       "https://mainnet-rpc.rayls.com"
+    ]
+  },
+  {
+    "id": 1231,
+    "key": "UtronMainnet",
+    "name": "Ultron Mainnet",
+    "rpcs": [
+      "https://ultron-rpc.net",
+      "https://1231.rpc.thirdweb.com"
     ]
   },
   {
@@ -1943,24 +1961,6 @@ const chains = [
     ]
   },
   {
-    "id": 1231,
-    "key": "UtronMainnet",
-    "name": "Ultron Mainnet",
-    "rpcs": [
-      "https://ultron-rpc.net",
-      "https://1231.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 1990,
-    "key": "QIEV3",
-    "name": "QIEMainnet",
-    "rpcs": [
-      "https://rpc1mainnet.qie.digital",
-      "https://rpc5mainnet.qie.digital"
-    ]
-  },
-  {
     "id": 10000,
     "key": "smartbch",
     "name": "Smart Bitcoin Cash",
@@ -1975,22 +1975,31 @@ const chains = [
     ]
   },
   {
-    "id": 151,
-    "key": "rbn",
-    "name": "Redbelly Network Mainnet",
-    "rpcs": [
-      "https://governors.mainnet.redbelly.network",
-      "https://rpc.ankr.com/redbelly_mainnet",
-      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=151",
-      "https://151.rpc.thirdweb.com"
-    ]
-  },
-  {
     "id": 2372,
     "key": "besc",
     "name": "BESC HYPERCHAIN",
     "rpcs": [
       "https://rpc.beschyperchain.com"
+    ]
+  },
+  {
+    "id": 4488,
+    "key": "HYDRA",
+    "name": "Hydra Chain",
+    "rpcs": [
+      "https://rpc-mainnet.hydrachain.org",
+      "https://4488.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 39797,
+    "key": "nrg",
+    "name": "Energi Mainnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/39797",
+      "https://nodeapi.energi.network",
+      "https://explorer.energi.network/api/eth-rpc",
+      "https://39797.rpc.thirdweb.com"
     ]
   },
   {
@@ -2007,14 +2016,14 @@ const chains = [
     ]
   },
   {
-    "id": 39797,
-    "key": "nrg",
-    "name": "Energi Mainnet",
+    "id": 151,
+    "key": "rbn",
+    "name": "Redbelly Network Mainnet",
     "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/39797",
-      "https://nodeapi.energi.network",
-      "https://explorer.energi.network/api/eth-rpc",
-      "https://39797.rpc.thirdweb.com"
+      "https://governors.mainnet.redbelly.network",
+      "https://rpc.ankr.com/redbelly_mainnet",
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=151",
+      "https://151.rpc.thirdweb.com"
     ]
   },
   {
@@ -2049,6 +2058,14 @@ const chains = [
     ]
   },
   {
+    "id": 329,
+    "key": "virbicoin",
+    "name": "VirBiCoin",
+    "rpcs": [
+      "https://rpc.virbicoin.com"
+    ]
+  },
+  {
     "id": 698,
     "key": "Matchain",
     "name": "Matchain",
@@ -2057,24 +2074,6 @@ const chains = [
       "https://rpc.matchain.io",
       "https://rpc.ankr.com/matchain_mainnet",
       "https://698.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 648,
-    "key": "ace",
-    "name": "Endurance Smart Chain Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/648",
-      "https://rpc-endurance.fusionist.io",
-      "https://648.rpc.thirdweb.com"
-    ]
-  },
-  {
-    "id": 329,
-    "key": "virbicoin",
-    "name": "VirBiCoin",
-    "rpcs": [
-      "https://rpc.virbicoin.com"
     ]
   },
   {
@@ -2187,17 +2186,6 @@ const chains = [
     ]
   },
   {
-    "id": 61803,
-    "key": "Etica",
-    "name": "Etica Mainnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/61803",
-      "https://eticamainnet.eticascan.org",
-      "https://eticamainnet.eticaprotocol.org",
-      "https://61803.rpc.thirdweb.com"
-    ]
-  },
-  {
     "id": 1907,
     "key": "bitci",
     "name": "Bitcichain Mainnet",
@@ -2215,6 +2203,17 @@ const chains = [
       "https://lb.routeme.sh/rpc/evm/41923",
       "https://rpc.educhain.xyz",
       "https://41923.rpc.thirdweb.com"
+    ]
+  },
+  {
+    "id": 61803,
+    "key": "Etica",
+    "name": "Etica Mainnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/61803",
+      "https://eticamainnet.eticascan.org",
+      "https://eticamainnet.eticaprotocol.org",
+      "https://61803.rpc.thirdweb.com"
     ]
   },
   {
@@ -2245,12 +2244,13 @@ const chains = [
     ]
   },
   {
-    "id": 4488,
-    "key": "HYDRA",
-    "name": "Hydra Chain",
+    "id": 648,
+    "key": "ace",
+    "name": "Endurance Smart Chain Mainnet",
     "rpcs": [
-      "https://rpc-mainnet.hydrachain.org",
-      "https://4488.rpc.thirdweb.com"
+      "https://lb.routeme.sh/rpc/evm/648",
+      "https://rpc-endurance.fusionist.io",
+      "https://648.rpc.thirdweb.com"
     ]
   },
   {
@@ -11292,6 +11292,14 @@ const chains = [
     ]
   },
   {
+    "id": 51888,
+    "key": "memento-mainnet",
+    "name": "Memento Mainnet",
+    "rpcs": [
+      "https://rpc.mementoblockchain.com"
+    ]
+  },
+  {
     "id": 52401,
     "key": "qu",
     "name": "Quinvium",
@@ -16368,31 +16376,35 @@ const chains = [
   {
     "id": 33000,
     "key": "zero-beacon",
-    "name": "Zero Beacon",
+    "name": "Zero [Beacon Chain]",
     "rpcs": []
   },
   {
     "id": 33001,
     "key": "zero-system",
-    "name": "Zero System Zone",
+    "name": "Zero [System Zone]",
     "rpcs": []
   },
   {
     "id": 33002,
-    "key": "zero-interop",
-    "name": "Zero Interop Zone",
-    "rpcs": []
+    "key": "zero-evm",
+    "name": "Zero [EVM Zone]",
+    "rpcs": [
+      "https://public.evm.zero.layerzero.network"
+    ]
   },
   {
     "id": 33003,
     "key": "zero-atlas",
-    "name": "LayerZero ATLAS",
-    "rpcs": []
+    "name": "Zero [ATLAS]",
+    "rpcs": [
+      "https://api.atlas.layerzero.network/zone-rpc"
+    ]
   },
   {
     "id": 33004,
-    "key": "zero-private",
-    "name": "Zero Private Zone",
+    "key": "zero-payments",
+    "name": "Zero [Payments Zone]",
     "rpcs": []
   },
   {
@@ -16911,14 +16923,6 @@ const chains = [
     "name": "Loot Mainnet",
     "rpcs": [
       "https://rpc.lootchain.com/http"
-    ]
-  },
-  {
-    "id": 51888,
-    "key": "memento-mainnet",
-    "name": "Memento Mainnet",
-    "rpcs": [
-      "https://rpc.mementoblockchain.com"
     ]
   },
   {
@@ -17723,6 +17727,12 @@ const chains = [
     ]
   },
   {
+    "id": 886229927,
+    "key": "memento",
+    "name": "Memento Mainnet",
+    "rpcs": []
+  },
+  {
     "id": 88788,
     "key": "ptek",
     "name": "PropTech Mainnet",
@@ -18141,14 +18151,6 @@ const chains = [
     ]
   },
   {
-    "id": 688688,
-    "key": "pharos-testnet",
-    "name": "Pharos Testnet",
-    "rpcs": [
-      "https://testnet.dplabs-internal.com"
-    ]
-  },
-  {
     "id": 5001,
     "key": "mantle-testnet",
     "name": "Mantle Testnet",
@@ -18173,6 +18175,14 @@ const chains = [
     "name": "Mantle Hoodi Testnet",
     "rpcs": [
       "https://rpc.hoodi.mantle.xyz"
+    ]
+  },
+  {
+    "id": 688688,
+    "key": "pharos-testnet",
+    "name": "Pharos Testnet",
+    "rpcs": [
+      "https://testnet.dplabs-internal.com"
     ]
   },
   {
@@ -18258,6 +18268,15 @@ const chains = [
     ]
   },
   {
+    "id": 98867,
+    "key": "plume-testnet",
+    "name": "Plume Testnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/98867",
+      "https://testnet-rpc.plume.org"
+    ]
+  },
+  {
     "id": 59140,
     "key": "linea-goerli",
     "name": "Linea Goerli",
@@ -18276,15 +18295,6 @@ const chains = [
       "https://linea-sepolia.drpc.org",
       "https://linea-sepolia.therpc.io",
       "https://linea-sepolia-rpc.publicnode.com"
-    ]
-  },
-  {
-    "id": 98867,
-    "key": "plume-testnet",
-    "name": "Plume Testnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/98867",
-      "https://testnet-rpc.plume.org"
     ]
   },
   {
@@ -18451,16 +18461,6 @@ const chains = [
     ]
   },
   {
-    "id": 808813,
-    "key": "bob-sepolia",
-    "name": "BOB Sepolia",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/808813",
-      "https://bob-sepolia.rpc.gobob.xyz",
-      "https://bob-testnet.drpc.org"
-    ]
-  },
-  {
     "id": 1998991,
     "key": "xp-test",
     "name": "Xphere Testnet",
@@ -18468,6 +18468,16 @@ const chains = [
       "https://lb.routeme.sh/rpc/evm/1998991",
       "https://rpc.ankr.com/xphere_testnet",
       "http://testnet.x-phere.com"
+    ]
+  },
+  {
+    "id": 808813,
+    "key": "bob-sepolia",
+    "name": "BOB Sepolia",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/808813",
+      "https://bob-sepolia.rpc.gobob.xyz",
+      "https://bob-testnet.drpc.org"
     ]
   },
   {
@@ -18574,17 +18584,6 @@ const chains = [
     ]
   },
   {
-    "id": 50312,
-    "key": "SomniaTestnet",
-    "name": "Somnia Testnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/50312",
-      "https://dream-rpc.somnia.network",
-      "https://rpc.ankr.com/somnia_testnet/6e3fd81558cf77b928b06b38e9409b4677b637118114e83364486294d5ff4811",
-      "https://api.infra.testnet.somnia.network"
-    ]
-  },
-  {
     "id": 174,
     "key": "eni-test",
     "name": "ENI Testnet",
@@ -18603,6 +18602,17 @@ const chains = [
       "https://opbnb-testnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3",
       "https://opbnb-testnet.nodereal.io/v1/e9a36765eb8a40b9bd12e680a1fd2bc5",
       "https://opbnb-testnet-rpc.publicnode.com"
+    ]
+  },
+  {
+    "id": 50312,
+    "key": "SomniaTestnet",
+    "name": "Somnia Testnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/50312",
+      "https://dream-rpc.somnia.network",
+      "https://rpc.ankr.com/somnia_testnet/6e3fd81558cf77b928b06b38e9409b4677b637118114e83364486294d5ff4811",
+      "https://api.infra.testnet.somnia.network"
     ]
   },
   {
@@ -18674,14 +18684,6 @@ const chains = [
     ]
   },
   {
-    "id": 38836,
-    "key": "igra-testnet",
-    "name": "Igra Testnet",
-    "rpcs": [
-      "https://galleon-testnet.igralabs.com:8545"
-    ]
-  },
-  {
     "id": 945,
     "key": "bittensor-evm-testnet",
     "name": "Subtensor EVM Testnet",
@@ -18689,6 +18691,14 @@ const chains = [
       "https://lb.routeme.sh/rpc/evm/945",
       "https://bittensor-testnet-lite-public.nodies.app",
       "https://test.chain.opentensor.ai"
+    ]
+  },
+  {
+    "id": 38836,
+    "key": "igra-testnet",
+    "name": "Igra Testnet",
+    "rpcs": [
+      "https://galleon-testnet.igralabs.com:8545"
     ]
   },
   {
@@ -18705,6 +18715,15 @@ const chains = [
     ]
   },
   {
+    "id": 365,
+    "key": "theta-testnet",
+    "name": "Theta Testnet",
+    "rpcs": [
+      "https://lb.routeme.sh/rpc/evm/365",
+      "https://eth-rpc-api-testnet.thetatoken.org/rpc"
+    ]
+  },
+  {
     "id": 1075,
     "key": "iotaevm-testnet",
     "name": "IOTA EVM Testnet",
@@ -18717,12 +18736,12 @@ const chains = [
     ]
   },
   {
-    "id": 365,
-    "key": "theta-testnet",
-    "name": "Theta Testnet",
+    "id": 42261,
+    "key": "emerald-testnet",
+    "name": "Oasis Emerald Testnet",
     "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/365",
-      "https://eth-rpc-api-testnet.thetatoken.org/rpc"
+      "https://lb.routeme.sh/rpc/evm/42261",
+      "https://testnet.emerald.oasis.io"
     ]
   },
   {
@@ -18735,12 +18754,12 @@ const chains = [
     ]
   },
   {
-    "id": 42261,
-    "key": "emerald-testnet",
-    "name": "Oasis Emerald Testnet",
+    "id": 9372,
+    "key": "OAS_TEST",
+    "name": "Oasys Testnet",
     "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/42261",
-      "https://testnet.emerald.oasis.io"
+      "https://lb.routeme.sh/rpc/evm/9372",
+      "https://rpc.testnet.oasys.games"
     ]
   },
   {
@@ -18750,15 +18769,6 @@ const chains = [
     "rpcs": [
       "https://lb.routeme.sh/rpc/evm/11011",
       "https://sepolia.shape.network"
-    ]
-  },
-  {
-    "id": 9372,
-    "key": "OAS_TEST",
-    "name": "Oasys Testnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/9372",
-      "https://rpc.testnet.oasys.games"
     ]
   },
   {
@@ -18805,6 +18815,14 @@ const chains = [
     ]
   },
   {
+    "id": 1230,
+    "key": "UltronTestnet",
+    "name": "Ultron Testnet",
+    "rpcs": [
+      "https://ultron-dev.io"
+    ]
+  },
+  {
     "id": 57000,
     "key": "tsys-rollux",
     "name": "Rollux Testnet",
@@ -18816,20 +18834,21 @@ const chains = [
     ]
   },
   {
-    "id": 1230,
-    "key": "UltronTestnet",
-    "name": "Ultron Testnet",
+    "id": 8844,
+    "key": "THYDRA",
+    "name": "Hydra Chain Testnet",
     "rpcs": [
-      "https://ultron-dev.io"
+      "https://lb.routeme.sh/rpc/evm/8844",
+      "https://rpc-testnet.hydrachain.org"
     ]
   },
   {
-    "id": 153,
-    "key": "rbn-testnet",
-    "name": "Redbelly Network Testnet",
+    "id": 49797,
+    "key": "tnrg",
+    "name": "Energi Testnet",
     "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/153",
-      "https://governors.testnet.redbelly.network"
+      "https://lb.routeme.sh/rpc/evm/49797",
+      "https://nodeapi.test.energi.network"
     ]
   },
   {
@@ -18843,12 +18862,12 @@ const chains = [
     ]
   },
   {
-    "id": 49797,
-    "key": "tnrg",
-    "name": "Energi Testnet",
+    "id": 153,
+    "key": "rbn-testnet",
+    "name": "Redbelly Network Testnet",
     "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/49797",
-      "https://nodeapi.test.energi.network"
+      "https://lb.routeme.sh/rpc/evm/153",
+      "https://governors.testnet.redbelly.network"
     ]
   },
   {
@@ -18970,15 +18989,6 @@ const chains = [
     "name": "Camp Network Testnet V2",
     "rpcs": [
       "https://rpc-campnetwork.xyz"
-    ]
-  },
-  {
-    "id": 8844,
-    "key": "THYDRA",
-    "name": "Hydra Chain Testnet",
-    "rpcs": [
-      "https://lb.routeme.sh/rpc/evm/8844",
-      "https://rpc-testnet.hydrachain.org"
     ]
   },
   {
@@ -21016,6 +21026,14 @@ const chains = [
     "name": "Metaplayerone Dubai Testnet",
     "rpcs": [
       "https://rpc-dubai.mp1network.com"
+    ]
+  },
+  {
+    "id": 2129,
+    "key": "memento-testnet",
+    "name": "Memento Testnet",
+    "rpcs": [
+      "https://rpc.memento.zeeve.online"
     ]
   },
   {
@@ -27610,14 +27628,6 @@ const chains = [
     ]
   },
   {
-    "id": 2129,
-    "key": "memento-testnet",
-    "name": "Memento Testnet",
-    "rpcs": [
-      "https://rpc.memento.zeeve.online"
-    ]
-  },
-  {
     "id": 21519080,
     "key": "tjr-devnet",
     "name": "Tajirchain Devnet",
@@ -27876,31 +27886,33 @@ const chains = [
   {
     "id": 43000,
     "key": "zero-beacon-testnet",
-    "name": "Zero Beacon Testnet",
+    "name": "Zero [Beacon Chain] Testnet",
     "rpcs": []
   },
   {
     "id": 43001,
     "key": "zero-system-testnet",
-    "name": "Zero System Zone Testnet",
+    "name": "Zero [System Zone] Testnet",
     "rpcs": []
   },
   {
     "id": 43002,
-    "key": "zero-interop-testnet",
-    "name": "Zero Interop Zone Testnet",
-    "rpcs": []
+    "key": "zero-evm-testnet",
+    "name": "Zero [EVM Zone] Testnet",
+    "rpcs": [
+      "https://public.testnet.evm.zero.layerzero.network"
+    ]
   },
   {
     "id": 43003,
     "key": "zero-atlas-testnet",
-    "name": "LayerZero ATLAS Testnet",
+    "name": "Zero [ATLAS] Testnet",
     "rpcs": []
   },
   {
     "id": 43004,
-    "key": "zero-private-testnet",
-    "name": "Zero Private Zone Testnet",
+    "key": "zero-payments-testnet",
+    "name": "Zero [Payments Zone] Testnet",
     "rpcs": []
   },
   {
@@ -28369,6 +28381,12 @@ const chains = [
     "rpcs": [
       "https://rpc-testnet.azore.technology"
     ]
+  },
+  {
+    "id": 88288,
+    "key": "memento-sepolia",
+    "name": "Memento Testnet",
+    "rpcs": []
   },
   {
     "id": 91273001,
