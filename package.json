@@ -1,6 +1,6 @@
 {
   "name": "chainlist-provider",
-  "version": "1.0.207",
+  "version": "1.0.208",
   "description": "",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
